@@ -14,6 +14,6 @@ Documentation of installation process I followed:
     5) angular#~1.x which resolved to 1.5.6 and is required by angular-xeditable#0.1.12
     6) angular#>=1.4.0 which resolved to 1.5.6 and is required by angular-bootstrap#1.3.3
 Choose 2. It finishes the build and bower_components can be seen in gleaner-frontend.  
-5) Change all occurences of previous server URL with the current server URL and also change gleaner server from localhost to the current server URL.
+5) Change all occurences of previous server URL with the current server URL and also change gleaner server from localhost to the current server URL.  
 6) Replace occurences of mongodb default port 27017 with 17017.
 
